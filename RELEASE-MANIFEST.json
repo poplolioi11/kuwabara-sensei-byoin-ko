@@ -1,0 +1,115 @@
+{
+  "schema": "antique-format-derived-release/1",
+  "record_id_predecessor": "24531840",
+  "package_version": "0.1.1",
+  "archived_transcription_version": "0.1.0",
+  "release_kind": "reversible-reading-derivative",
+  "version_doi": "10.5281/zenodo.24783410",
+  "previous_version_doi": "10.5281/zenodo.24531840",
+  "concept_doi": "10.5281/zenodo.24531839",
+  "previous_archive_sha256": "3f7b8cb54c58c25c8c6351816b81589355dc9a4878c18aee039b9143fc7e9a77",
+  "source_document_canonical_sha256": "6aa6ae1e738774089a15d6143e3b82770fca5b30fbf93878f303c60c901057a9",
+  "text_decisions_changed": false,
+  "image_review_performed_for_this_release": false,
+  "source_frame_count": 22,
+  "transcription_units": 375,
+  "uncertainty_records": 176,
+  "gap_records": 3,
+  "unchanged_files": [
+    "LICENSE.md",
+    "data/document.json",
+    "data/manifest.json",
+    "data/review.json",
+    "data/tei.sidecar.json",
+    "data/text.sidecar.json",
+    "data/text.tei.xml",
+    "data/text.txt"
+  ],
+  "archived_original_front_matter": {
+    "README.md": "provenance/v0.1.0-README.md",
+    "CITATION.cff": "provenance/v0.1.0-CITATION.cff",
+    "PACKAGE-SHA256SUMS.txt": "provenance/v0.1.0-PACKAGE-SHA256SUMS.txt"
+  },
+  "files": {
+    "CHANGELOG.md": {
+      "sha256": "78f67cffbf08f4d2c5b1f466548a5cec0ea9ff8f9ca18d33954002defe5a23b1",
+      "bytes": 185
+    },
+    "CITATION.cff": {
+      "sha256": "f38ec99c1555ce5dd6674e88ada80bfbb5c0329f25fa26648226f10d81d6e243",
+      "bytes": 1915
+    },
+    "LICENSE.md": {
+      "sha256": "fee0433b2e24df6f6976c63cb7c662effd0b449b533a89954e75a6c2272906ac",
+      "bytes": 627
+    },
+    "METHODS.md": {
+      "sha256": "cd2cf75f4b330a745825ba222297dbf7ea89a80fa295f55d56e7e5c340d3ed1b",
+      "bytes": 634
+    },
+    "NOTES.md": {
+      "sha256": "9813a1355e573d90901e0a6da578751ac5594fd99fc6038a4c3666722079f5eb",
+      "bytes": 639
+    },
+    "README.md": {
+      "sha256": "106157f7f06ea7acf465a40a1700638b53ff577338fab98436dfae6166f7c560",
+      "bytes": 965
+    },
+    "data/document.json": {
+      "sha256": "f871a8ae84f756b1f9239d339e43359a1693aa5ebe263b01cc79d9fa95dbdd93",
+      "bytes": 108553
+    },
+    "data/manifest.json": {
+      "sha256": "de3738ea7fc22e9a8b0ed59498f269386072fb4212f665dce7d1da06aadaed72",
+      "bytes": 1123
+    },
+    "data/review.json": {
+      "sha256": "623de2e1275bf3b4ad0bcb9efed3e30050280f0b8ddacd97bfa0d312bbfe6322",
+      "bytes": 586098
+    },
+    "data/tei.sidecar.json": {
+      "sha256": "f57175c129abfc07b9e6f048792776167d372bb71c95b1caec6ef6db8960755c",
+      "bytes": 26431
+    },
+    "data/text.sidecar.json": {
+      "sha256": "ee5e5af2aa37d7a207eca0c059d4bda470012b54bf82548b836467e917c84c66",
+      "bytes": 27154
+    },
+    "data/text.tei.xml": {
+      "sha256": "ac1430938da72d3d3a6a9c5defae0acec0852a684bc5920d30dc342922db42dd",
+      "bytes": 30300
+    },
+    "data/text.txt": {
+      "sha256": "98868690ac5a801ad696d6aaa49808e7c5e91df87d4c4345d9c0c8b0eb77cd34",
+      "bytes": 14945
+    },
+    "provenance/v0.1.0-CITATION.cff": {
+      "sha256": "018cf0361b47866c39a8e0cc84215c775b8e52be641712553d469fbc5d1565e1",
+      "bytes": 1800
+    },
+    "provenance/v0.1.0-PACKAGE-SHA256SUMS.txt": {
+      "sha256": "99f4418373d683f1eb99c5fabb259a45b01608c33ffe00bb077fe4b094169c74",
+      "bytes": 826
+    },
+    "provenance/v0.1.0-README.md": {
+      "sha256": "17fb12800e055485a82666a0753b17957e7e4ad4a8b4b84dee22177e40ecbdfa",
+      "bytes": 5775
+    },
+    "reading/reading-coverage.tsv": {
+      "sha256": "d08b26bab6dcc4b2c5fce59666e21c4c4e17717ec75e5de6733d12f16fd76999",
+      "bytes": 4676
+    },
+    "reading/reading-ranges.tsv": {
+      "sha256": "bae9f59cd08350459d93b19c7d6e75cfe6900f31bbb05c9a238c58d26ef51255",
+      "bytes": 102386
+    },
+    "reading/source-annotations.tsv": {
+      "sha256": "86fcdc25666f0f2b318a490960bc661199be517cd99f2ffba472fff9358771d0",
+      "bytes": 59127
+    },
+    "reading/text-reading.txt": {
+      "sha256": "e92d13b67e981aac8b15b8744f11ae573cc6ff70c256fa43a2c8c23445afec29",
+      "bytes": 16961
+    }
+  }
+}
